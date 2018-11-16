@@ -34,3 +34,6 @@ or
 ```
 sudo iotop -oa
 ```
+### Liquidprompt
+https://github.com/nojhan/liquidprompt
+
