@@ -11,6 +11,11 @@ sudo apt install openjdk-8-jre icedtea-8-plugin
 ### Clean toolbar
 * Window->Perspective->Customize Perspective..
 * Disable/Enable useless/useful items
+## Plugin
+* Bash Editor
+# Git
+`sudo apt install git`
+
 # CMake
 ```
 cmake -H. -Bbuild
