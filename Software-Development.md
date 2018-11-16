@@ -13,6 +13,7 @@ sudo apt install openjdk-8-jre icedtea-8-plugin
 * Disable/Enable useless/useful items
 ## Plugin
 * Bash Editor
+* CMake Editor
 # Git
 `sudo apt install git`
 
