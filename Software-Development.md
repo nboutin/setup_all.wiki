@@ -19,6 +19,8 @@ sudo apt install openjdk-8-jre icedtea-8-plugin
 
 # CMake
 ```
+sudo apt install cmake
+
 cmake -H. -Bbuild
 cmake --build build
 cmake --build build --target test
