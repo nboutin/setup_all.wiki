@@ -35,5 +35,6 @@ or
 sudo iotop -oa
 ```
 ### Liquidprompt
-https://github.com/nojhan/liquidprompt
+https://github.com/nojhan/liquidprompt<br>
+Use ~/.config/liquidpromptrc to disable sensor temperature error message
 
