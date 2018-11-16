@@ -1,9 +1,10 @@
 # Ubuntu
+## Keyboard shortcut
+Maximize window `super + up`
 ## From fresh installation
 ```
 sudo apt update
-sudo apt upgrade
-sudo apt autoremove
+sudo apt sudo apt autoremove
 ```
 ## Upgrade distribution
 ```
@@ -14,6 +15,15 @@ sudo do-release-upgrade
 ```
 
 ## Tools
+### Terminator
+```
+sudo apt install terminator
+```
+### Partioning
+gparted
+```
+sudo apt install gparted
+```
 ### Disk Monitoring
 iotop
 ```
