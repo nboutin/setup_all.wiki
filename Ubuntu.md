@@ -4,7 +4,7 @@ Maximize window `super + up`
 ## From fresh installation
 ```
 sudo apt update
-sudo apt sudo apt autoremove
+sudo apt autoremove
 ```
 ## Upgrade distribution
 ```
